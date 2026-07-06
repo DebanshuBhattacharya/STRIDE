@@ -353,7 +353,7 @@ input:focus-visible {
   display: flex;
   align-items: center;
   position: relative;
-  padding-top: 140px;
+  padding-top: 50px;
   padding-bottom: 80px;
   overflow: hidden;
 }
@@ -393,8 +393,8 @@ input:focus-visible {
   font-size: 13px;
   font-weight: 600;
   color: var(--text-secondary);
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: #faf3e7;
+  border: 1px solid #faf3e7;
   padding: 8px 16px;
   border-radius: 100px;
   margin-bottom: var(--space-4);
@@ -893,7 +893,7 @@ img {
 }
 @media (max-width: 768px) {
   .testimonial-card {
-    width: 300px;
+    width: 250px;
     padding: 1.5rem;
   }
 }
@@ -1115,7 +1115,7 @@ footer {
 /* =========================================================
    RESPONSIVE
    ========================================================= */
-@media (max-width: 1024px) {
+@media (max-width: 1000px) {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
