@@ -250,7 +250,12 @@ if (!useStaticFallback) {
 
   storyTl
     .to("#storyBgWord", { opacity: 0.08, scale: 1.08, duration: 1 })
-    .fromTo("#storyShoe", { opacity: 0 }, { opacity: 1, rotate: 8, duration: 1 }, 0)
+    .fromTo(
+      "#storyShoe",
+      { opacity: 0 },
+      { opacity: 1, rotate: 8, duration: 1 },
+      0,
+    )
     .fromTo(
       "#card1",
       { opacity: 0, y: 30 },
@@ -648,3 +653,4 @@ if (navbarWrap) {
     }
   });
 }
+
