@@ -399,22 +399,16 @@ input:focus-visible {
   border-radius: 100px;
   margin-bottom: var(--space-4);
 }
-.hero-eyebrow .pulse {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent-2);
-  animation: pulse 2s infinite;
-}
+
 @keyframes pulse {
   0% {
     box-shadow: 0 0 0 0 #faf3e7;
   }
   70% {
-    box-shadow: 0 0 0 8px #FAF3E7;
+    box-shadow: 0 0 0 8px #faf3e7;
   }
   100% {
-    box-shadow: 0 0 0 0 #FAF3E7;
+    box-shadow: 0 0 0 0 #faf3e7;
   }
 }
 .hero-title {
